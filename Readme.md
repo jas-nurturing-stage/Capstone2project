@@ -61,6 +61,7 @@ capstone-02/
 
 ---
 
+
 ## 🚀 Getting Started
 
 ### 1. 🌐 Create GitHub Repository
@@ -77,11 +78,14 @@ capstone-02/
 5. ✅ Optionally add `.gitignore` (e.g., Python template)
 6. Click **“Create repository”**
 
+
 > 💡 *Tip: Clone locally after creation:*
+
 > ```bash
 > git clone https://github.com/your-username/capstone-02.git
 > cd capstone-02
 > ```
+
 
 ---
 
@@ -765,5 +769,6 @@ This project is released under the MIT License, granting you the freedom to:
 
 <div align="center">
   <p>Built with ❤️ by Jasmine Saheb</p>
-</div>#   C a p s t o n e 2 p r o j e c t  
+</div>#   C a p s t o n e 2 p r o j e c t 
+ 
  # Capstone2project
