@@ -742,13 +742,14 @@ There’s a single job called `build-and-scan`. It runs on GitHub’s Ubuntu run
             body: comment
           });
    ```
-   Only runs for PRs.  
+ Only runs for PRs.  
    - Reads `scan-results.json`  
    - Generates a Markdown table with vulnerability stats  
    - Posts it as a PR comment (so reviewers see security results inline).
-  ![pull_request Result](images/pull-request-description.png)
-   Grafana Dashboard
-   ![grafana dashboard Result](images/grafana-dashboard.png)
+ ![pull_request Result](images/pull-request-description.png)
+  
+ Grafana Dashboard
+![grafana dashboard Result](images/grafana-dashboard.png)
 
 ## 📜 Project Information
 
@@ -771,4 +772,4 @@ This project is released under the MIT License, granting you the freedom to:
   <p>Built with ❤️ by Jasmine Saheb</p>
 </div>#   C a p s t o n e 2 p r o j e c t 
  
- # Capstone2project
+
